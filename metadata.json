@@ -1,0 +1,6 @@
+{
+  "name": "Love Yourself · Suga Confession",
+  "description": "A romantic BTS Love Yourself era and Suga-inspired interactive confession letter with polaroid memories, customizable template, and looping soft piano.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
