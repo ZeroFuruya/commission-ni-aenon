@@ -166,7 +166,7 @@ export function ConfessionPrompt({
                   type="button"
                   onClick={() =>
                     setLightboxImage({
-                      src: '/src/assets/images/suga_polaroid_cafe_1796483005786.jpg',
+                      src: './src/assets/images/suga_polaroid_cafe_1796483005786.jpg',
                       alt: 'Seoul rooftop terrace with iced americano and black acoustic guitar',
                       caption: noState.moodCaption,
                     })
@@ -187,7 +187,7 @@ export function ConfessionPrompt({
                     <div className="aspect-[4/3] w-full overflow-hidden rounded-xl bg-gradient-to-br from-pink-100 via-purple-100 to-sky-100">
                       {!cafeFailed ? (
                         <img
-                          src="/src/assets/images/suga_polaroid_cafe_1796483005786.jpg"
+                          src="./src/assets/images/suga_polaroid_cafe_1796483005786.jpg"
                           alt="Seoul rooftop terrace with iced americano and black acoustic guitar"
                           referrerPolicy="no-referrer"
                           onError={() => setCafeFailed(true)}

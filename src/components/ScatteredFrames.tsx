@@ -159,8 +159,11 @@ export function ScatteredGalleryProvider({
   const [viewingSlot, setViewingSlot] = useState<ScatteredFrameSlot | null>(null);
 
   useEffect(() => {
+    if (typeof window !== 'undefined' && window.location.hostname.endsWith('.github.io')) {
+      return;
+    }
     let cancelled = false;
-    fetch(`/api/frames?board=${encodeURIComponent(boardId)}`)
+    fetch(`./api/frames?board=${encodeURIComponent(boardId)}`)
       .then((res) => (res.ok ? res.json() : null))
       .then((data: { frames?: Record<string, FrameOverride> } | null) => {
         if (!cancelled && data && typeof data.frames === 'object' && data.frames !== null) {

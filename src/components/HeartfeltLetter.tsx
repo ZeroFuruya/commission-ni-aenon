@@ -29,7 +29,7 @@ interface MiniPolaroid {
 const LETTER_POLAROIDS: MiniPolaroid[] = [
   {
     id: 'suga-piano',
-    src: '/frames/letter-suga-01.jpg',
+    src: './frames/letter-suga-01.jpg',
     alt: 'Suga smiling in warm sunlight during the BTS 5th Anniversary photoshoot in Los Angeles',
     caption: 'Min Yoongi · Sunshine',
     era: 'Suga · 03.09',
@@ -45,7 +45,7 @@ const LETTER_POLAROIDS: MiniPolaroid[] = [
   },
   {
     id: 'suga-cat-tangerine',
-    src: '/src/assets/images/suga_tangerine_cat_1796483004766.jpg',
+    src: './src/assets/images/suga_tangerine_cat_1796483004766.jpg',
     alt: 'Sleepy white cream cat curled beside fresh tangerines and sheet music',
     caption: 'Tangerines & Lil Meow',
     era: 'Yoongi Mood',
@@ -55,7 +55,7 @@ const LETTER_POLAROIDS: MiniPolaroid[] = [
   },
   {
     id: 'ly-peonies',
-    src: '/src/assets/images/ly_pastel_bouquet_1796483006726.jpg',
+    src: './src/assets/images/ly_pastel_bouquet_1796483006726.jpg',
     alt: 'Blush peonies, lavender flowers, iridescent paper, and cream stationery',
     caption: 'Love Yourself · Answer',
     era: 'BTS · 08.24',

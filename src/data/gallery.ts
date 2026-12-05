@@ -21,7 +21,7 @@ export interface PolaroidPhoto {
 export const GALLERY_PHOTOS: PolaroidPhoto[] = [
   {
     id: 'suga-piano',
-    src: '/src/assets/images/suga_piano_aesthetic_1796483004131.jpg',
+    src: './src/assets/images/suga_piano_aesthetic_1796483004131.jpg',
     alt: 'Mint-silver haired pianist playing a vintage grand piano in a sunlit pastel room',
     eraLabel: 'Suga · First Love Mood',
     dateStamp: '03.09 · D-DAY',
@@ -33,7 +33,7 @@ export const GALLERY_PHOTOS: PolaroidPhoto[] = [
   },
   {
     id: 'purple-ocean',
-    src: '/src/assets/images/hero_bts_purple_ocean_1796483004207.jpg',
+    src: './src/assets/images/hero_bts_purple_ocean_1796483004207.jpg',
     alt: 'BTS concert stadium glowing with a purple ARMY lightstick ocean and pink cherry blossom petals',
     eraLabel: 'BTS · Love Yourself Tour',
     dateStamp: '06.13 · ARMY',
@@ -45,7 +45,7 @@ export const GALLERY_PHOTOS: PolaroidPhoto[] = [
   },
   {
     id: 'suga-cat-tangerine',
-    src: '/src/assets/images/suga_tangerine_cat_1796483004766.jpg',
+    src: './src/assets/images/suga_tangerine_cat_1796483004766.jpg',
     alt: 'Sleepy white cream cat curled beside fresh tangerines and handwritten piano sheet music',
     eraLabel: 'Yoongi · Cat & Tangerines',
     dateStamp: '09.01 · SWEET',
@@ -57,7 +57,7 @@ export const GALLERY_PHOTOS: PolaroidPhoto[] = [
   },
   {
     id: 'seoul-rooftop-guitar',
-    src: '/src/assets/images/suga_polaroid_cafe_1796483005786.jpg',
+    src: './src/assets/images/suga_polaroid_cafe_1796483005786.jpg',
     alt: 'Seoul rooftop cafe at dusk with iced americano, black acoustic guitar, and music notebook',
     eraLabel: 'Agust D · Rooftop Acoustic',
     dateStamp: '10.13 · SEOUL',
@@ -69,7 +69,7 @@ export const GALLERY_PHOTOS: PolaroidPhoto[] = [
   },
   {
     id: 'ly-peonies-letter',
-    src: '/src/assets/images/ly_pastel_bouquet_1796483006726.jpg',
+    src: './src/assets/images/ly_pastel_bouquet_1796483006726.jpg',
     alt: 'Blush pink peonies, lavender wildflowers, iridescent paper, and cream stationery cards',
     eraLabel: 'Love Yourself · Answer',
     dateStamp: '08.24 · BLOOM',
@@ -81,7 +81,7 @@ export const GALLERY_PHOTOS: PolaroidPhoto[] = [
   },
   {
     id: 'seven-sunset',
-    src: '/src/assets/images/bts_seven_silhouettes_1796483004729.jpg',
+    src: './src/assets/images/bts_seven_silhouettes_1796483004729.jpg',
     alt: 'Seven friends standing together watching a pastel pink and lavender sunset over a wildflower meadow',
     eraLabel: 'Love Yourself · Her',
     dateStamp: '09.18 · SUNSET',

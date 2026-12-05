@@ -33,7 +33,7 @@ export const SCATTERED_FRAME_SLOTS: ScatteredFrameSlot[] = [
   {
     id: 'frame-01',
     slotNumber: '01',
-    src: '/frames/frame-01.jpg',
+    src: './frames/frame-01.jpg',
     alt: 'Suga smiling during the BTS 5th Anniversary Party photoshoot in Los Angeles (May 2018)',
     caption: 'Suga · LA Afternoon',
     placeholderHint: 'Your Photo 01',
@@ -57,7 +57,7 @@ export const SCATTERED_FRAME_SLOTS: ScatteredFrameSlot[] = [
   {
     id: 'frame-02',
     slotNumber: '02',
-    src: '/frames/frame-02.jpg',
+    src: './frames/frame-02.jpg',
     alt: 'Suga performing live on stage during the Agust D Tour at UBS Arena (April 2023)',
     caption: 'Agust D · Stage Light',
     placeholderHint: 'Your Photo 02',
@@ -81,7 +81,7 @@ export const SCATTERED_FRAME_SLOTS: ScatteredFrameSlot[] = [
   {
     id: 'frame-03',
     slotNumber: '03',
-    src: '/frames/frame-03.jpg',
+    src: './frames/frame-03.jpg',
     alt: 'All seven BTS members bowing together at the end of the Love Yourself concert in Nagoya (January 2019)',
     caption: 'Purple Ocean · Nagoya',
     placeholderHint: 'Your Photo 03',
@@ -105,7 +105,7 @@ export const SCATTERED_FRAME_SLOTS: ScatteredFrameSlot[] = [
   {
     id: 'frame-04',
     slotNumber: '04',
-    src: '/frames/frame-04.jpg',
+    src: './frames/frame-04.jpg',
     alt: 'Suga portrait in warm sunlit LA afternoon during BTS 5th Anniversary photoshoot (May 2018)',
     caption: 'Soft Smile · Min Yoongi',
     placeholderHint: 'Your Photo 04',
@@ -129,7 +129,7 @@ export const SCATTERED_FRAME_SLOTS: ScatteredFrameSlot[] = [
   {
     id: 'frame-05',
     slotNumber: '05',
-    src: '/frames/frame-05.jpg',
+    src: './frames/frame-05.jpg',
     alt: 'Suga in pastel pink jacket behind the scenes of Boy With Luv (March 2019)',
     caption: 'Boy With Luv · Pastel',
     placeholderHint: 'Your Photo 05',
@@ -155,7 +155,7 @@ export const SCATTERED_FRAME_SLOTS: ScatteredFrameSlot[] = [
   {
     id: 'frame-06',
     slotNumber: '06',
-    src: '/frames/frame-06.jpg',
+    src: './frames/frame-06.jpg',
     alt: 'BTS performing Mic Drop on stage during the Love Yourself tour in Hong Kong (March 2019)',
     caption: 'Love Yourself · Encore',
     placeholderHint: 'Your Photo 06',
@@ -179,7 +179,7 @@ export const SCATTERED_FRAME_SLOTS: ScatteredFrameSlot[] = [
   {
     id: 'frame-07',
     slotNumber: '07',
-    src: '/frames/frame-07.jpg',
+    src: './frames/frame-07.jpg',
     alt: 'Suga singing under warm spotlight on the Agust D Tour (April 2023)',
     caption: 'Acoustic Nights · Suga',
     placeholderHint: 'Your Photo 07',
@@ -203,7 +203,7 @@ export const SCATTERED_FRAME_SLOTS: ScatteredFrameSlot[] = [
   {
     id: 'frame-08',
     slotNumber: '08',
-    src: '/frames/frame-08.jpg',
+    src: './frames/frame-08.jpg',
     alt: 'Suga editorial portrait for Valentino and Marie Claire Korea',
     caption: 'Min Yoongi · Editorial',
     placeholderHint: 'Your Photo 08',
@@ -227,7 +227,7 @@ export const SCATTERED_FRAME_SLOTS: ScatteredFrameSlot[] = [
   {
     id: 'frame-09',
     slotNumber: '09',
-    src: '/frames/frame-09.jpg',
+    src: './frames/frame-09.jpg',
     alt: 'Suga relaxed outdoors during BTS 5th Anniversary Party photoshoot in Los Angeles (May 2018)',
     caption: 'Seesaw Melody · 2018',
     placeholderHint: 'Your Photo 09',
@@ -251,7 +251,7 @@ export const SCATTERED_FRAME_SLOTS: ScatteredFrameSlot[] = [
   {
     id: 'frame-10',
     slotNumber: '10',
-    src: '/frames/frame-10.jpg',
+    src: './frames/frame-10.jpg',
     alt: 'Suga holding microphone during live performance at UBS Arena (April 2023)',
     caption: 'Yoongi · Forever Encore',
     placeholderHint: 'Your Photo 10',
@@ -277,7 +277,7 @@ export const SCATTERED_FRAME_SLOTS: ScatteredFrameSlot[] = [
   {
     id: 'frame-11',
     slotNumber: '11',
-    src: '/frames/frame-11.jpg',
+    src: './frames/frame-11.jpg',
     alt: 'All seven BTS members together in pastel suits for the Dispatch White Day Special (February 2019)',
     caption: 'OT7 · White Day',
     placeholderHint: 'Your Photo 11',
@@ -301,7 +301,7 @@ export const SCATTERED_FRAME_SLOTS: ScatteredFrameSlot[] = [
   {
     id: 'frame-12',
     slotNumber: '12',
-    src: '/frames/frame-12.jpg',
+    src: './frames/frame-12.jpg',
     alt: 'Suga candid smile during BTS 5th Anniversary Party shoot in Los Angeles (May 2018)',
     caption: 'Suga · Sweet Smile',
     placeholderHint: 'Your Photo 12',
@@ -325,7 +325,7 @@ export const SCATTERED_FRAME_SLOTS: ScatteredFrameSlot[] = [
   {
     id: 'frame-13',
     slotNumber: '13',
-    src: '/frames/frame-13.jpg',
+    src: './frames/frame-13.jpg',
     alt: 'BTS performing DNA under rainbow stage lights during Love Yourself concert in Nagoya (January 2019)',
     caption: 'BTS · Love Yourself',
     placeholderHint: 'Your Photo 13',
@@ -349,7 +349,7 @@ export const SCATTERED_FRAME_SLOTS: ScatteredFrameSlot[] = [
   {
     id: 'frame-14',
     slotNumber: '14',
-    src: '/frames/frame-14.jpg',
+    src: './frames/frame-14.jpg',
     alt: 'Suga performing at the piano & stage during Agust D Tour (April 2023)',
     caption: 'Yoongi · First Love',
     placeholderHint: 'Your Photo 14',
